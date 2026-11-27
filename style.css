@@ -1,0 +1,72 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1d1d1f;
+  --muted: #6e6e73;
+  --line: #e5e5ea;
+  --card: #f5f5f7;
+  --accent: #0a7cff;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --fg: #f5f5f7;
+    --muted: #a1a1a6;
+    --line: #2c2c2e;
+    --card: #1c1c1e;
+    --accent: #3d9bff;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "PingFang SC", "Helvetica Neue", sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  margin-bottom: 40px;
+}
+.brand { display: flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 600; }
+.brand img { width: 32px; height: 32px; border-radius: 7px; }
+.brand:hover { text-decoration: none; }
+nav.lang { display: flex; gap: 4px; font-size: 14px; }
+nav.lang a {
+  padding: 4px 10px; border-radius: 999px; color: var(--muted);
+}
+nav.lang a.on { background: var(--card); color: var(--fg); }
+nav.lang a:hover { text-decoration: none; color: var(--fg); }
+
+.hero { text-align: center; margin-bottom: 40px; }
+.hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 4px 20px rgba(0,0,0,.12); }
+.hero h1 { font-size: 34px; line-height: 1.2; margin: 20px 0 8px; letter-spacing: -0.02em; }
+.hero p { color: var(--muted); margin: 0 auto; max-width: 30em; }
+
+h1 { font-size: 30px; line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 4px; }
+h2 { font-size: 21px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
+.meta { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+
+.card { background: var(--card); border-radius: 14px; padding: 16px 20px; margin: 16px 0; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; width: 6em; }
+
+footer {
+  margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 14px;
+}
+footer p { margin: 0 0 6px; }
+
+/* 有脚本时只显示一种语言；没有脚本时全部显示。 */
+.js [data-lang][hidden] { display: none; }
