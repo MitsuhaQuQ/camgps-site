@@ -14,7 +14,7 @@
 <main>
 <header class="top">
   <a class="brand" href="./"><img src="icon.png" alt="">CamGPS</a>
-  <nav class="lang"><a href="#en">EN</a><a href="#zh">中文</a><a href="#ja">日本語</a></nav>
+  <nav class="lang"><a href="#en">EN</a><a href="#zh">简体中文</a><a href="#zh-hant">繁體中文</a><a href="#ja">日本語</a></nav>
 </header>
 
 <article data-lang="en">
@@ -44,7 +44,9 @@
   <h3>Do I need to keep the app open?</h3>
   <p>No. But don’t swipe CamGPS away in the app switcher: iOS then stops waking it until you open it again.</p>
   <h3>My photos have no location.</h3>
-  <p>Check that Location is set to Always with Precise Location on, that location linking is on in the camera’s menu, and that the home screen shows a current location. In high-accuracy mode, locations less accurate than 20 m are not written; you can relax this in Settings.</p>
+  <p>Check that Location is set to Always with Precise Location on, that location linking is on in the camera’s menu, and that the home screen shows a current location. With “Write Low-Accuracy Locations” off, locations less accurate than 30 m are not written; for places without a precise location (subway, indoors), choose what happens under “Without a Precise Location” in Settings.</p>
+  <h3>My camera can’t take location over Bluetooth.</h3>
+  <p>Record your iPhone’s track with the GPS Logger, then export it as GPX, or write the locations straight into the photos on your memory card through a card reader.</p>
   <h3>Can I still use the camera maker’s app?</h3>
   <p><strong>Sony:</strong> both apps can be connected at the same time. <strong>Canon:</strong> when adding the camera, choose “Maker’s App” to reuse Camera Connect’s pairing, or tap “Hand Over to Maker’s App” in the camera’s details to transfer photos. <strong>Nikon:</strong> on one iPhone, the camera accepts either CamGPS or SnapBridge, not both. To transfer photos, use SnapBridge’s Wi-Fi mode; CamGPS can switch the camera to Wi-Fi for you.</p>
   <h3>How much battery does it use?</h3>
@@ -82,7 +84,9 @@
   <h3>需要一直开着 App 吗？</h3>
   <p>不需要。但不要在多任务界面上滑关掉 CamGPS，否则系统不会再自动唤醒它，直到你重新打开。</p>
   <h3>照片没有位置。</h3>
-  <p>确认定位是“始终”并打开了精确位置、相机菜单里打开了位置信息链接，并且首页显示着当前位置。高精度模式下误差超过 20 米的位置不写入，可以在设置里放宽。</p>
+  <p>确认定位是“始终”并打开了精确位置、相机菜单里打开了位置信息链接，并且首页显示着当前位置。关闭“允许低精度位置写入”时，误差超过 30 米的位置不写入；地铁、室内等没有精确定位的地方，可以在设置的“没有精确定位时”选择怎么处理。</p>
+  <h3>相机不支持蓝牙定位怎么办？</h3>
+  <p>用“GPS 记录器”记录 iPhone 的轨迹，之后导出 GPX，或用读卡器把位置直接写进存储卡上的照片。</p>
   <h3>还能用原厂 App 吗？</h3>
   <p><strong>Sony</strong>：两个 App 可以同时连着。<strong>Canon</strong>：添加时选“沿用原厂 App”，或在相机详情里点“临时交给原厂 App”传照片。<strong>Nikon</strong>：同一部 iPhone 上相机只认 CamGPS 或 SnapBridge 其中一个。传照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相机切到 Wi-Fi。</p>
   <h3>耗电吗？</h3>
@@ -91,6 +95,46 @@
   <h2>支持</h2>
   <p>有问题请发邮件到 <a href="mailto:contact@nekorails.com">contact@nekorails.com</a>。如果同步停了，请附上 设置 › 调试工具 › 导出日志 里的日志。</p>
   <p><a href="privacy#zh">隐私政策</a>：CamGPS 不收集任何数据。</p>
+</article>
+
+<article data-lang="zh-hant">
+  <div class="hero" data-title="CamGPS – 用 iPhone 為照片記錄位置">
+    <img src="icon.png" alt="CamGPS 圖示">
+    <h1>讓每張照片都帶著位置</h1>
+    <p>CamGPS 透過藍牙把 iPhone 的位置傳給相機。iPhone 鎖定時照樣同步，相機開機後會自動重新連線。</p>
+  </div>
+
+  <h2>已測試的相機</h2>
+  <table>
+    <tr><th>Sony</th><td>α1、α7 V、α99 II</td></tr>
+    <tr><th>Canon</th><td>EOS R5 Mark II、EOS R5 C</td></tr>
+    <tr><th>Nikon</th><td>Z5II</td></tr>
+  </table>
+  <p class="meta">其他支援透過藍牙與手機同步位置的相機也可能可用。需要 iOS 18 或以上版本。</p>
+
+  <h2>開始使用</h2>
+  <ul>
+    <li>允許藍牙、定位（使用 App 期間，開啟精確位置）和通知。</li>
+    <li>讓相機進入手機配對狀態，在「相機」頁新增它。</li>
+    <li>新增相機後把定位改為<strong>永遠</strong>，iPhone 鎖定時也能寫入位置。</li>
+    <li>在相機選單裡開啟位置資訊連結。之後不用再打開 CamGPS。</li>
+  </ul>
+
+  <h2>常見問題</h2>
+  <h3>需要一直開著 App 嗎？</h3>
+  <p>不需要。但不要在 App 切換器裡把 CamGPS 往上滑掉，否則系統不會再自動喚醒它，直到你重新打開。</p>
+  <h3>照片沒有位置。</h3>
+  <p>確認定位是「永遠」並開啟了精確位置、相機選單裡開啟了位置資訊連結，而且首頁顯示著目前位置。關閉「允許低精確度位置寫入」時，誤差超過 30 公尺的位置不會寫入；地鐵、室內等沒有精確定位的地方，可以在設定的「沒有精確定位時」選擇怎麼處理。</p>
+  <h3>還能用原廠 App 嗎？</h3>
+  <p><strong>Sony</strong>：兩個 App 可以同時連線。<strong>Canon</strong>：新增時選「沿用原廠 App」，或在相機詳細資料裡點「暫時交給原廠 App」傳照片。<strong>Nikon</strong>：同一支 iPhone 上相機只認 CamGPS 或 SnapBridge 其中一個。傳照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相機切到 Wi-Fi。</p>
+  <h3>相機不支援藍牙定位怎麼辦？</h3>
+  <p>用「GPS 記錄器」記錄 iPhone 的軌跡，之後輸出 GPX，或用讀卡機把位置直接寫進記憶卡上的照片。</p>
+  <h3>耗電嗎？</h3>
+  <p>只在相機連線、或 GPS 記錄器在記錄時定位。出門一整天可以在首頁開啟省電模式：用網路定位取得大略座標，不開 GPS。</p>
+
+  <h2>支援</h2>
+  <p>有問題請寄信到 <a href="mailto:contact@nekorails.com">contact@nekorails.com</a>。如果同步停了，請附上 設定 › 除錯工具 › 輸出記錄檔 裡的記錄檔。</p>
+  <p><a href="privacy#zh-hant">隱私權政策</a>：CamGPS 不收集任何資料。</p>
 </article>
 
 <article data-lang="ja">
@@ -120,7 +164,9 @@
   <h3>アプリを開いたままにする必要はありますか？</h3>
   <p>いいえ。ただし App スイッチャーで CamGPS を上にスワイプして終了しないでください。再び開くまで iOS が起動しなくなります。</p>
   <h3>写真に位置情報が入りません。</h3>
-  <p>位置情報が「常に」で正確な位置情報がオンになっていること、カメラのメニューで位置情報リンクがオンになっていること、ホーム画面に現在地が表示されていることを確認してください。高精度モードでは誤差 20 m を超える位置情報は書き込みません。設定で緩められます。</p>
+  <p>位置情報が「常に」で正確な位置情報がオンになっていること、カメラのメニューで位置情報リンクがオンになっていること、ホーム画面に現在地が表示されていることを確認してください。「低精度の位置も書き込む」がオフのときは、誤差 30 m を超える位置情報は書き込みません。地下鉄や屋内など正確な位置情報がない場所での動作は、設定の「正確な位置情報がないとき」で選べます。</p>
+  <h3>カメラが Bluetooth の位置情報に対応していません。</h3>
+  <p>GPSロガーで iPhone のトラックを記録し、GPX で書き出すか、カードリーダー経由でメモリーカードの写真に位置情報を直接書き込めます。</p>
   <h3>メーカー純正アプリも使えますか？</h3>
   <p><strong>Sony</strong>：両方のアプリを同時に接続できます。<strong>Canon</strong>：追加時に「純正アプリ」を選んで Camera Connect のペアリングを使うか、カメラの詳細で「純正アプリに一時的に譲る」をタップして写真を転送します。<strong>Nikon</strong>：1 台の iPhone では CamGPS か SnapBridge のどちらか一方だけがカメラに登録できます。写真の転送は SnapBridge の Wi-Fi モードを使い、カメラの Wi-Fi への切り替えは CamGPS からも行えます。</p>
   <h3>バッテリーは減りますか？</h3>
