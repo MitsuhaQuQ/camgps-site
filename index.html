@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CamGPS – Geotag your photos from your iPhone</title>
-<meta name="description" content="CamGPS sends your iPhone's location to Sony, Canon and Nikon cameras over Bluetooth, even while your iPhone is locked.">
+<meta name="description" content="CamGPS sends your iPhone's location to Sony, Canon, Nikon and Fujifilm cameras over Bluetooth, even while your iPhone is locked.">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
@@ -25,12 +25,23 @@
   </div>
 
   <h2>Tested cameras</h2>
-  <table>
-    <tr><th>Sony</th><td>α1, α7 V, α99 II</td></tr>
-    <tr><th>Canon</th><td>EOS R5 Mark II, EOS R5 C</td></tr>
-    <tr><th>Nikon</th><td>Z5II</td></tr>
+  <table class="compat">
+    <thead><tr><th>Camera</th><th>Syncs</th><th>Reconnects</th><th>When locked</th><th>In photos</th></tr></thead>
+    <tbody>
+      <tr><th>Sony α1</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α7 V</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α99 II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 Mark II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 C</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+      <tr><th>Nikon Z5II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z6III</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon D850</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z8</th><td>✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr><th>Fujifilm X-Pro3</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+    </tbody>
   </table>
-  <p class="meta">Other cameras with smartphone location linking over Bluetooth may also work. Requires iOS 18 or later.</p>
+  <p class="meta"><strong>Syncs:</strong> pairs and sends location. <strong>Reconnects:</strong> resumes on its own when the camera is turned back on. <strong>When locked:</strong> also resumes after the iPhone has been locked for hours. <strong>In photos:</strong> location and time checked in the photos. – means not tested yet.</p>
+  <p class="meta">Other cameras with smartphone location linking over Bluetooth may also work. Fujifilm cameras on 2025 or later firmware (such as X100VI and X-T5) aren’t supported yet. Requires iOS 18 or later.</p>
 
   <h2>Getting started</h2>
   <ul>
@@ -48,7 +59,7 @@
   <h3>My camera can’t take location over Bluetooth.</h3>
   <p>Record your iPhone’s track with the GPS Logger, then export it as GPX, or write the locations straight into the photos on your memory card through a card reader.</p>
   <h3>Can I still use the camera maker’s app?</h3>
-  <p><strong>Sony:</strong> both apps can be connected at the same time. <strong>Canon:</strong> when adding the camera, choose “Maker’s App” to reuse Camera Connect’s pairing, or tap “Hand Over to Maker’s App” in the camera’s details to transfer photos. <strong>Nikon:</strong> on one iPhone, the camera accepts either CamGPS or SnapBridge, not both. To transfer photos, use SnapBridge’s Wi-Fi mode; CamGPS can switch the camera to Wi-Fi for you.</p>
+  <p><strong>Sony:</strong> both apps can be connected at the same time. <strong>Canon:</strong> when adding the camera, choose “Maker’s App” to reuse Camera Connect’s pairing, or tap “Hand Over to Maker’s App” in the camera’s details to transfer photos. <strong>Nikon:</strong> on one iPhone, the camera accepts either CamGPS or SnapBridge, not both. To transfer photos, use SnapBridge’s Wi-Fi mode; CamGPS can switch the camera to Wi-Fi for you. <strong>Fujifilm:</strong> the camera saves CamGPS and XApp as separate pairing destinations and connects to only one at a time. To use XApp, go to Bluetooth/Smartphone Setting › Select Pairing Destination on the camera and select the entry starting with “iPhone-”.</p>
   <h3>How much battery does it use?</h3>
   <p>Location runs only while a camera is connected or the GPS Logger is recording. For long days, turn on Power Saving on the home screen: it uses coarse network location instead of GPS.</p>
 
@@ -65,12 +76,23 @@
   </div>
 
   <h2>已测试的相机</h2>
-  <table>
-    <tr><th>Sony</th><td>α1、α7 V、α99 II</td></tr>
-    <tr><th>Canon</th><td>EOS R5 Mark II、EOS R5 C</td></tr>
-    <tr><th>Nikon</th><td>Z5II</td></tr>
+  <table class="compat">
+    <thead><tr><th>相机</th><th>同步</th><th>自动重连</th><th>锁屏重连</th><th>照片位置</th></tr></thead>
+    <tbody>
+      <tr><th>Sony α1</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α7 V</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α99 II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 Mark II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 C</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+      <tr><th>Nikon Z5II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z6III</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon D850</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z8</th><td>✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr><th>Fujifilm X-Pro3</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+    </tbody>
   </table>
-  <p class="meta">其他支持通过蓝牙与手机同步位置的相机也可能可用。需要 iOS 18 或更高版本。</p>
+  <p class="meta"><strong>同步</strong>：能配对并发送位置。<strong>自动重连</strong>：相机重新开机后自动恢复同步。<strong>锁屏重连</strong>：iPhone 锁屏几小时后也能自动恢复。<strong>照片位置</strong>：核对过照片里的位置和时间。– 表示尚未测试。</p>
+  <p class="meta">其他支持通过蓝牙与手机同步位置的相机也可能可用。搭载 2025 年及以后固件的 Fujifilm 相机（如 X100VI、X-T5）暂不支持。需要 iOS 18 或更高版本。</p>
 
   <h2>开始使用</h2>
   <ul>
@@ -88,7 +110,7 @@
   <h3>相机不支持蓝牙定位怎么办？</h3>
   <p>用“GPS 记录器”记录 iPhone 的轨迹，之后导出 GPX，或用读卡器把位置直接写进存储卡上的照片。</p>
   <h3>还能用原厂 App 吗？</h3>
-  <p><strong>Sony</strong>：两个 App 可以同时连着。<strong>Canon</strong>：添加时选“沿用原厂 App”，或在相机详情里点“临时交给原厂 App”传照片。<strong>Nikon</strong>：同一部 iPhone 上相机只认 CamGPS 或 SnapBridge 其中一个。传照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相机切到 Wi-Fi。</p>
+  <p><strong>Sony</strong>：两个 App 可以同时连着。<strong>Canon</strong>：添加时选“沿用原厂 App”，或在相机详情里点“临时交给原厂 App”传照片。<strong>Nikon</strong>：同一部 iPhone 上相机只认 CamGPS 或 SnapBridge 其中一个。传照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相机切到 Wi-Fi。<strong>Fujifilm</strong>：相机会将 CamGPS 和 XApp 保存为不同的配对目的地，同时只连接一个。使用 XApp 时，在相机的“蓝牙/智能手机设置 > 选择配对目的地”中选择以“iPhone-”开头的项目。</p>
   <h3>耗电吗？</h3>
   <p>只在相机连着、或 GPS 记录器在记录时定位。出门一整天可以在首页打开节能模式：用网络定位取大致坐标，不开 GPS。</p>
 
@@ -105,12 +127,23 @@
   </div>
 
   <h2>已測試的相機</h2>
-  <table>
-    <tr><th>Sony</th><td>α1、α7 V、α99 II</td></tr>
-    <tr><th>Canon</th><td>EOS R5 Mark II、EOS R5 C</td></tr>
-    <tr><th>Nikon</th><td>Z5II</td></tr>
+  <table class="compat">
+    <thead><tr><th>相機</th><th>同步</th><th>重新連線</th><th>鎖定時</th><th>照片位置</th></tr></thead>
+    <tbody>
+      <tr><th>Sony α1</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α7 V</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α99 II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 Mark II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 C</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+      <tr><th>Nikon Z5II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z6III</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon D850</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z8</th><td>✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr><th>Fujifilm X-Pro3</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+    </tbody>
   </table>
-  <p class="meta">其他支援透過藍牙與手機同步位置的相機也可能可用。需要 iOS 18 或以上版本。</p>
+  <p class="meta"><strong>同步</strong>：能配對並傳送位置。<strong>重新連線</strong>：相機重新開機後自動恢復同步。<strong>鎖定時</strong>：iPhone 鎖定幾小時後也能自動恢復。<strong>照片位置</strong>：核對過照片裡的位置和時間。– 表示尚未測試。</p>
+  <p class="meta">其他支援透過藍牙與手機同步位置的相機也可能可用。搭載 2025 年及之後韌體的 Fujifilm 相機（如 X100VI、X-T5）暫不支援。需要 iOS 18 或以上版本。</p>
 
   <h2>開始使用</h2>
   <ul>
@@ -126,7 +159,7 @@
   <h3>照片沒有位置。</h3>
   <p>確認定位是「永遠」並開啟了精確位置、相機選單裡開啟了位置資訊連結，而且首頁顯示著目前位置。關閉「允許低精確度位置寫入」時，誤差超過 30 公尺的位置不會寫入；地鐵、室內等沒有精確定位的地方，可以在設定的「沒有精確定位時」選擇怎麼處理。</p>
   <h3>還能用原廠 App 嗎？</h3>
-  <p><strong>Sony</strong>：兩個 App 可以同時連線。<strong>Canon</strong>：新增時選「沿用原廠 App」，或在相機詳細資料裡點「暫時交給原廠 App」傳照片。<strong>Nikon</strong>：同一支 iPhone 上相機只認 CamGPS 或 SnapBridge 其中一個。傳照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相機切到 Wi-Fi。</p>
+  <p><strong>Sony</strong>：兩個 App 可以同時連線。<strong>Canon</strong>：新增時選「沿用原廠 App」，或在相機詳細資料裡點「暫時交給原廠 App」傳照片。<strong>Nikon</strong>：同一支 iPhone 上相機只認 CamGPS 或 SnapBridge 其中一個。傳照片用 SnapBridge 的 Wi-Fi 模式，CamGPS 可以替你把相機切到 Wi-Fi。<strong>Fujifilm</strong>：相機會將 CamGPS 和 XApp 儲存為不同的配對目的地，同時只連接一個。使用 XApp 時，在相機的「藍牙/智慧手機設定 > 選取配對目的地」中選取以「iPhone-」開頭的項目。</p>
   <h3>相機不支援藍牙定位怎麼辦？</h3>
   <p>用「GPS 記錄器」記錄 iPhone 的軌跡，之後輸出 GPX，或用讀卡機把位置直接寫進記憶卡上的照片。</p>
   <h3>耗電嗎？</h3>
@@ -145,12 +178,23 @@
   </div>
 
   <h2>動作確認済みのカメラ</h2>
-  <table>
-    <tr><th>Sony</th><td>α1、α7 V、α99 II</td></tr>
-    <tr><th>Canon</th><td>EOS R5 Mark II、EOS R5 C</td></tr>
-    <tr><th>Nikon</th><td>Z5II</td></tr>
+  <table class="compat">
+    <thead><tr><th>カメラ</th><th>同期</th><th>自動再接続</th><th>ロック中</th><th>写真に記録</th></tr></thead>
+    <tbody>
+      <tr><th>Sony α1</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α7 V</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Sony α99 II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 Mark II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Canon EOS R5 C</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+      <tr><th>Nikon Z5II</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z6III</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon D850</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><th>Nikon Z8</th><td>✓</td><td class="no">–</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr><th>Fujifilm X-Pro3</th><td>✓</td><td>✓</td><td class="no">–</td><td>✓</td></tr>
+    </tbody>
   </table>
-  <p class="meta">Bluetooth でスマートフォンと位置情報を連携できるその他のカメラでも動作する場合があります。iOS 18 以降が必要です。</p>
+  <p class="meta"><strong>同期</strong>：ペアリングして位置情報を送信できる。<strong>自動再接続</strong>：カメラの電源を入れ直すと自動で同期を再開する。<strong>ロック中</strong>：iPhone を数時間ロックしたあとでも自動で再開する。<strong>写真に記録</strong>：写真の位置情報と時刻を確認済み。– は未確認。</p>
+  <p class="meta">Bluetooth でスマートフォンと位置情報を連携できるその他のカメラでも動作する場合があります。2025年以降のファームウェアを搭載した Fujifilm 機（X100VI、X-T5 など）には現在対応していません。iOS 18 以降が必要です。</p>
 
   <h2>はじめかた</h2>
   <ul>
@@ -168,7 +212,7 @@
   <h3>カメラが Bluetooth の位置情報に対応していません。</h3>
   <p>GPSロガーで iPhone のトラックを記録し、GPX で書き出すか、カードリーダー経由でメモリーカードの写真に位置情報を直接書き込めます。</p>
   <h3>メーカー純正アプリも使えますか？</h3>
-  <p><strong>Sony</strong>：両方のアプリを同時に接続できます。<strong>Canon</strong>：追加時に「純正アプリ」を選んで Camera Connect のペアリングを使うか、カメラの詳細で「純正アプリに一時的に譲る」をタップして写真を転送します。<strong>Nikon</strong>：1 台の iPhone では CamGPS か SnapBridge のどちらか一方だけがカメラに登録できます。写真の転送は SnapBridge の Wi-Fi モードを使い、カメラの Wi-Fi への切り替えは CamGPS からも行えます。</p>
+  <p><strong>Sony</strong>：両方のアプリを同時に接続できます。<strong>Canon</strong>：追加時に「純正アプリ」を選んで Camera Connect のペアリングを使うか、カメラの詳細で「純正アプリに一時的に譲る」をタップして写真を転送します。<strong>Nikon</strong>：1 台の iPhone では CamGPS か SnapBridge のどちらか一方だけがカメラに登録できます。写真の転送は SnapBridge の Wi-Fi モードを使い、カメラの Wi-Fi への切り替えは CamGPS からも行えます。<strong>Fujifilm</strong>：CamGPS と XApp はカメラに別々のペアリング先として登録され、同時に接続できるのは一方だけです。XApp を使うときは、カメラの「Bluetooth/スマートフォン設定」>「ペアリング先選択」から「iPhone-」で始まる項目を選んでください。</p>
   <h3>バッテリーは減りますか？</h3>
   <p>位置情報はカメラの接続中と、GPSロガーで記録している間だけ使います。長時間の外出では、ホーム画面で省電力モードをオンにすると、GPS の代わりにネットワークによるおおよその位置情報を使います。</p>
 
@@ -179,7 +223,7 @@
 
 <footer>
   <p>© 2026 nekorails · <a href="privacy">Privacy Policy</a> · <a href="mailto:contact@nekorails.com">contact@nekorails.com</a></p>
-  <p>Sony, Canon and Nikon are trademarks of their respective owners. CamGPS is not affiliated with or endorsed by them.</p>
+  <p>Sony, Canon, Nikon and Fujifilm are trademarks of their respective owners. CamGPS is not affiliated with or endorsed by them.</p>
 </footer>
 </main>
 </body>

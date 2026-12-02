@@ -61,6 +61,12 @@ li { margin-bottom: 6px; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th, td { text-align: left; padding: 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 600; width: 6em; }
+table.compat th, table.compat td { width: 16%; text-align: center; padding: 8px 4px; }
+table.compat th:first-child { width: auto; }
+table.compat th:first-child { text-align: left; font-weight: 500; }
+table.compat thead th { font-size: 13px; font-weight: 600; color: var(--muted); vertical-align: bottom; }
+table.compat thead th:first-child { font-weight: 600; }
+table.compat .no { color: var(--muted); }
 
 footer {
   margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
